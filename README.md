@@ -103,14 +103,3 @@ python main.py
 
 > _Ensure internet access for Stooq API calls when running the notebook._
 
----
-
-## 📜 License  
-MIT License © 2025 — **Kluxuva**  
-
----
-
-## 🧭 Author  
-**Kluxuva**  
-Quantitative Research | Data Science | Market Systems Modeling  
-📫 [GitHub](https://github.com/Kluxuva)
