@@ -3,7 +3,7 @@
 
 ---
 
-## 🚀 Overview  
+## Overview  
 
 This project presents a **quantitative market model** inspired by the **Navier–Stokes equations** — the fundamental laws governing fluid motion.  
 By mapping **financial variables** to **physical analogues**, it explores how **market dynamics**, **liquidity**, and **sentiment shocks** evolve over time — similar to turbulence, viscosity, and external forces in fluid systems.  
@@ -17,7 +17,7 @@ This work bridges **data science**, **quantitative finance**, and **complex syst
 
 ---
 
-## 🧠 Conceptual Mapping
+## Conceptual Mapping
 
 | **Physics (Fluid Mechanics)** | **Finance Analogy** | **Meaning** |
 |----------------|------------------|------------------|
@@ -29,7 +29,7 @@ This work bridges **data science**, **quantitative finance**, and **complex syst
 
 ---
 
-## 🏗️ Project Workflow
+##  Project Workflow
 
 | **Block** | **Description** |
 |------------|-----------------|
@@ -46,7 +46,7 @@ This work bridges **data science**, **quantitative finance**, and **complex syst
 
 ---
 
-## 📊 Key Insights
+##  Key Insights
 
 - **High-volatility assets (e.g., NVDA)** act as **shock transmitters**, amplifying systemic risk.  
 - **Low-volatility, stable assets (e.g., JNJ)** serve as **shock absorbers**, dampening volatility waves.  
@@ -55,16 +55,9 @@ This work bridges **data science**, **quantitative finance**, and **complex syst
 
 ---
 
-## 🧩 Technologies Used
 
-- **Python Libraries:**  
-  `pandas`, `numpy`, `matplotlib`, `seaborn`, `pandas_datareader`, `networkx`, `scikit-learn`, `matplotlib.animation`
-- **Data Source:** [Stooq Market Data API](https://stooq.com)
-- **Visualization:** Seaborn heatmaps, dynamic network graphs, and flow field animations  
 
----
-
-## 📈 Sample Outputs
+##  Sample Outputs
 
 ### 🔹 Market Flow Simulation
 Simulated vs actual price velocity dynamics mapped through Navier–Stokes analogues.  
@@ -79,27 +72,4 @@ Visual propagation of sentiment shocks through a correlation-weighted financial 
 Identifies assets that **transmit or absorb** systemic shocks most effectively.  
 
 ---
-
-## 💡 Research & Quantitative Relevance
-
-This model aligns with themes in:
-- **Quantitative Finance** – nonlinear dynamics, volatility modeling, systemic risk  
-- **Data Science** – multivariate time series analysis, graph modeling  
-- **Computational Physics** – fluid analogies in stochastic systems  
-- **Machine Learning for Finance** – simulation-based approaches to behavioral modeling  
-
-The approach demonstrates strong cross-domain reasoning, bridging **statistical learning**, **market microstructure**, and **theoretical modeling** — ideal for roles in **quant research, financial engineering, or risk analytics**.  
-
----
-
-## ⚙️ Installation & Usage
-
-```bash
-git clone https://github.com/Kluxuva/-Navier-Stokes-inspired-quantitative-model.git
-cd -Navier-Stokes-inspired-quantitative-model
-pip install -r requirements.txt
-python main.py
-```
-
-> _Ensure internet access for Stooq API calls when running the notebook._
 
